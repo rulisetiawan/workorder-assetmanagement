@@ -1,0 +1,10 @@
+DROP TABLE IF EXISTS master_task_checklists CASCADE;
+DROP TABLE IF EXISTS master_sla_matrix CASCADE;
+DROP TABLE IF EXISTS master_vendors CASCADE;
+DROP TABLE IF EXISTS master_parts CASCADE;
+DROP TABLE IF EXISTS master_part_categories CASCADE;
+DROP TABLE IF EXISTS master_asset_categories CASCADE;
+DROP TABLE IF EXISTS master_employees CASCADE;
+DROP TABLE IF EXISTS master_locations CASCADE;
+DROP TABLE IF EXISTS master_cost_centers CASCADE;
+DROP TABLE IF EXISTS master_users CASCADE;
